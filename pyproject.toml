@@ -1,0 +1,17 @@
+[project]
+name = "newsassistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.135.2",
+    "aiomysql>=0.2.0",
+    "sqlalchemy>=2.0.0",
+    "uvicorn>=0.42.0",
+    "passlib>=1.7.4",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
